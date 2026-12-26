@@ -67,6 +67,10 @@ npm start
 
 3. Open your browser and visit http://localhost:3000
 
+## Product videos
+
+`motion/` renders 9:16 product videos (MP4) from `motion/products.json`. It is independent of the web app; see [motion/README.md](motion/README.md).
+
 ## Deployment
 
 ### Backend Deployment
